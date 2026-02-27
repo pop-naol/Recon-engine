@@ -14,7 +14,7 @@ import httpx
 TIMEOUT_SECONDS = 5
 PORT_TIMEOUT_SECONDS = 1.5
 MAX_WORKERS = 8
-COMMON_PORTS = [21, 22, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 8080]
+COMMON_PORTS = [21, 22, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 8080,23]
 SECURITY_HEADERS = {
     "content-security-policy": "Content-Security-Policy",
     "strict-transport-security": "Strict-Transport-Security",

@@ -30,10 +30,10 @@ def build_app() -> tk.Tk:
     url_entry = tk.Entry(root, font=("Consolas", 12), width=80)
     url_entry.pack(pady=6)
     url_entry.insert(0, "https://example.com")
-
+    #outputs
     output_text = scrolledtext.ScrolledText(root, font=("Consolas", 10), width=118, height=38)
     output_text.pack(padx=12, pady=10)
-
+    
     output_text.tag_config("section", foreground="black", font=("Segoe UI", 10, "bold"))
     output_text.tag_config("green", foreground="green")
     output_text.tag_config("orange", foreground="dark orange")
