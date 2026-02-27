@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and local runtime artifacts
+*.log
+*.tmp
+
+# Recon outputs
+outputs/
+*_recon.json
+*_recon_*.json
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
